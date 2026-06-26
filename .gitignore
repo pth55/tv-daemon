@@ -1,0 +1,23 @@
+# Gradle
+.gradle/
+build/
+app/build/
+
+# Local environment config (machine-specific SDK path, never commit)
+local.properties
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Keystore -- NEVER commit your signing key
+*.keystore
+*.jks
+
+# Logs
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
